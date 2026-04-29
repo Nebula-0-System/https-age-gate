@@ -1,5 +1,5 @@
-# https-age-gate
-this repository is for a new browser extension that adds a new https header for easy and simple parental controls.
+# https-age-gate - archived
+this repository was for a new browser extension that would add a new https header for easy and simple parental controls. it is now archived since the attempt at a good faith interpretation of the laws that this repo represented, has now been obliterated. i recommend running [Ageless Linux](https://agelesslinux.org/) instead.
 
 # main idea
 the main idea for this is that the browser extension enforces https only mode across all sites, and also adds a specific http header, with one of 3, 3 byte additions: -13, -18, 18+, one for every legally significant age. these headers will be used as a full replacement for KOSA in the US, the UK's online safety act, and anything similar. the reason for using only three as 18+ is age of majority, so nothing should be blocked (though perhaps kid centric sites may want to do this for safety), -18 is anyone 13-18, as above 13 they can legally collect data, but can't show adult content, and -13 will be sites that need 0 data like, sudoku or something, that doesn't need to collect data and just needs to work.
